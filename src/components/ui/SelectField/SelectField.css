@@ -1,0 +1,17 @@
+.field__select {
+  appearance: none;
+  cursor: pointer;
+}
+
+.field__icon {
+  flex-shrink: 0;
+  margin-right: 10px;
+  color: var(--primary);
+}
+
+.field__chevron {
+  flex-shrink: 0;
+  margin-left: 8px;
+  color: var(--text-muted);
+  pointer-events: none;
+}
