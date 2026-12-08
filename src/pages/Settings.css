@@ -3,3 +3,44 @@
   flex-direction: column;
   gap: 16px;
 }
+
+.settings .field__label {
+  font-size: 13px;
+  color: var(--brand);
+}
+
+.settings .field__box {
+  height: 44px;
+  border-color: var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.settings .field__box--area {
+  height: auto;
+}
+
+.settings .field__box--error {
+  border-color: var(--danger);
+}
+
+.settings .field__box:focus-within {
+  border-color: var(--primary);
+  background: var(--surface);
+}
+
+@media (max-width: 1023px) {
+  .settings .field__input {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 639px) {
+  .settings .field__box {
+    height: 48px;
+  }
+
+  .settings .field__box--area {
+    height: auto;
+  }
+}

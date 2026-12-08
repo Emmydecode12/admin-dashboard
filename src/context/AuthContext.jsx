@@ -58,7 +58,7 @@ export function AuthProvider({ children }) {
  const login = async (email, password) => {
   try {
     setLoading(true);
-    console.log("API URL: ", config.API_URL);
+    console.log("API URL:", config.API_URL);
     const response = await fetch(`${config.API_URL}/api/auth/login`, {
       method: "POST",
       credentials: "include",
