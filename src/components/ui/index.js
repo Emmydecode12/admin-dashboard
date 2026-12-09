@@ -6,3 +6,6 @@ export { default as DataTable } from "./DataTable/DataTable";
 export { default as TextAreaField } from "./TextAreaField/TextAreaField";
 export { default as SelectField } from "./SelectField/SelectField";
 export { default as Toggle } from "./Toggle/Toggle";
+export { default as IconStatCard } from "./IconStatCard/IconStatCard";
+export { default as Pagination } from "./Pagination/Pagination";
+export { default as RowMenu } from "./RowMenu/RowMenu";

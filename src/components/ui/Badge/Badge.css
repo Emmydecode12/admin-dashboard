@@ -7,3 +7,13 @@
 }
 .badge--warning { background: var(--warning-bg); color: var(--warning); }
 .badge--success { background: var(--success-bg); color: var(--success); }
+
+/* Status: grey for "Inactive" (Active uses success, Pending uses warning) */
+.badge--neutral { background: #ECEBF3; color: #5E5B7A; }
+
+/* Property types */
+.badge--purple { background: #ECE9FD; color: #5B4FE0; }
+.badge--blue   { background: #E0EDFF; color: #1D63C9; }
+.badge--lilac  { background: #F3E8FF; color: #7E22CE; }
+.badge--sky    { background: #DFF3FD; color: #0B77A8; }
+.badge--indigo { background: #E6E8FF; color: #3F4BC4; }

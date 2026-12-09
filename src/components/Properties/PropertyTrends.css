@@ -1,0 +1,81 @@
+.trends__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.trends__title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.trends__tabs {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.trends__tab {
+  min-height: 32px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.trends__tab--active {
+  background: var(--primary);
+  color: #fff;
+}
+
+.trends__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.trends__legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.trends__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.trends__chart {
+  position: relative;
+  height: 280px;
+}
+
+@media (max-width: 639px) {
+  .trends__tabs {
+    width: 100%;
+  }
+
+  .trends__tab {
+    flex: 1;
+    min-height: 40px;
+  }
+
+  .trends__chart {
+    height: 240px;
+  }
+}

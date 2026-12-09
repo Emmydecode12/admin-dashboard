@@ -1,0 +1,17 @@
+.property-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.property-stats > * {
+  min-width: 0;
+}
+
+@media (max-width: 1023px) {
+  .property-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}

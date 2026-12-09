@@ -4,6 +4,7 @@ import ProtectedRoute from "./components/routes/ProtectedRoute";
 import GuestRoute from "./components/routes/GuestRoute";
 import Overview from "./pages/Overview";
 import Settings from "./pages/Settings";
+import Properties from "./pages/Properties";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
 import { AuthProvider } from "./context/AuthContext";
@@ -35,7 +36,19 @@ export default function App() {
             </DashboardLayout>
           }
         />
+
+
+                <Route
+          path="/properties"
+          element={
+            <DashboardLayout>
+              <Properties />
+            </DashboardLayout>
+          }
+        />
       </Route>
+
+
 
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>     

@@ -1,0 +1,60 @@
+.properties__stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.properties__row {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.properties__row > * {
+  min-width: 0;
+}
+
+.properties__row--charts {
+  grid-template-columns: 1.45fr 1fr;
+}
+
+.properties__row--main {
+  grid-template-columns: minmax(0, 1fr) 250px;
+}
+
+.properties__row--bottom {
+  grid-template-columns: 1.6fr 1fr;
+}
+
+.properties__side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+  .properties__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .properties__row--charts,
+  .properties__row--main,
+  .properties__row--bottom {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .properties__side {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 639px) {
+  .properties__side {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
